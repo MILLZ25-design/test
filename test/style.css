@@ -1,0 +1,13 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+div{
+    background: #ffffff;
+  color: #eee;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 9.6;
+}
+
